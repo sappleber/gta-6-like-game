@@ -1,0 +1,8 @@
+# secrets and private codes
+.env
+.env.*
+*codes*.txt
+*codes*.json
+# build output and packages
+*.zip
+node_modules/
